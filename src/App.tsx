@@ -48,9 +48,9 @@ type Experience = {
 
 const profile = {
   fullName: 'Sean Kirby Alipao',
-  title: 'Full Stack Web Developer',
+  title: 'Junior Web Developer',
   description:
-    'Computer Science student based in the Philippines, focused on building scalable web applications and practical systems that improve operations and decision-making.',
+    'Currently a Junior Web Developer based in the Philippines, specializing in building and maintaining scalable school management systems that enhance the digital experience of schools, administrators, and students.',
   email: 'seankirbyalipao23@gmail.com',
   github: 'https://github.com/skyyy-23',
   linkedin: 'https://www.linkedin.com/in/sean-kirby-alipao-899664357/',
@@ -71,15 +71,19 @@ const skillGroups: SkillGroup[] = [
   },
   {
     category: 'Development Tools',
-    items: ['Git', 'GitHub', 'VS Code', 'Postman', 'Thunder Client', 'Figma', 'Canva', 'Unity'],
+    items: ['Cursor','Git', 'GitHub', 'VS Code', 'Postman', 'Thunder Client', 'Figma', 'Canva', 'Unity'],
+  },
+  {
+    category: 'AI Tools',
+    items: ['Cursor', 'Codex', 'ChatGPT', 'Claude'],
   },
   {
     category: 'Deployment & Cloud Tools',
-    items: ['Render', 'Vercel', 'Docker'],
+    items: ['Google Cloud','Linux','Render', 'Vercel', 'Docker'],
   },
   {
     category: 'Other Skills',
-    items: ['UI/UX Design', 'REST API Development', 'MVC Architecture', 'Responsive Web Design'],
+    items: ['QA Tester','UI/UX Design', 'REST API Development', 'MVC Architecture', 'Responsive Web Design'],
   },
 ]
 
@@ -140,6 +144,21 @@ const projects: Project[] = [
 ]
 
 const experiences: Experience[] = [
+  {
+    role: 'Junior Web Developer',
+    company: 'OrangeApps Inc.',
+    duration: 'May 2026 - Present',
+    responsibilities: [
+      'Analyze, design and develop tests and test-automation suites.',
+      'Provide ongoing maintenance, support and enhancements in existing systems and platforms.',
+      'Test software development methodology in an agile environment.',
+      'Collaborate with engineers and business users to deliver scalable solutions.',
+    ],
+    achievements: [
+      'Enhance the current features of each school management system to improve the user experience and functionality.',
+      'Helped the clients to improve their business operations by providing efficient and effective solutions.',
+    ],
+  },
   {
     role: 'Web Developer Intern',
     company: 'LYB Solutions',
@@ -324,7 +343,7 @@ function App() {
                     <span />
                   </div>
                   <div className='hero-title-description'>
-                    <p className="eyebrow">Looking for full-time opportunities</p>
+                    <p className="eyebrow">Looking for Work from Home opportunities</p>
                     <h1>{profile.fullName}</h1>
                     <p className="hero-title">{profile.title}</p>
                     <p className="hero-description">{profile.description}</p>
@@ -400,17 +419,17 @@ function App() {
           <div className="about-layout">
             <article>
               <p>
-                I am a Computer Science student focused on creating reliable and maintainable web
+                I am a Computer Science graduate that focuses on creating reliable and maintainable web
                 applications. I enjoy turning complex requirements into clean systems that deliver
                 measurable outcomes.
               </p>
               <p>
-                My interests include full stack development, system design, and software
+                My interests include full stack web development, quality assurance, system design, and software
                 engineering that improves business efficiency across operations and reporting.
               </p>
               <p>
-                I am actively building practical projects that strengthen my architecture skills,
-                product thinking, and real-world delivery experience.
+                I am actively building and maintaining practical projects that strengthen my architecture skills,
+                product thinking, and real-world delivery experience. I also use AI tools to enhance my development workflow, I am also exploring new technologies and frameworks to stay current in the ever-evolving tech landscape.
               </p>
             </article>
 
@@ -418,8 +437,8 @@ function App() {
               <article className="card left-accent-card">
                 <h3>Education Background</h3>
                 <ul>
-                  <li className="muted">STI College Calamba 2022-2026</li>
-                  <li className="muted">Dean's Lister</li>
+                  <li className="muted">Graduated at STI College Calamba year 2026</li>
+                  <li className="muted">Cum Laude</li>
                   <li className="muted">Scholar of Laguna and Cabuyao</li>
                 </ul>
               </article>
@@ -427,7 +446,7 @@ function App() {
               <article className="card left-accent-card">
                 <h3>My Niche</h3>
                 <ul>
-                  <li>Full Stack Development</li>
+                  <li>Full Stack Web Development</li>
                   <li>UI/UX Design</li>
                   <li>QA Testing</li>
                 </ul>
@@ -543,10 +562,10 @@ function App() {
 
           <article className="card left-accent-card">
             <h3>Bachelor of Science in Computer Science</h3>
-            <p className="muted">STI College Calamba | Expected Graduation: July 2026</p>
+            <p className="muted">STI College Calamba | Graduated: July 2026</p>
             <br />
             <p>
-              Academic Achievements.
+              Cum Laude graduate with a strong foundation in computer science principles, programming, and software development. Gained practical experience through internships and projects, focusing on web development, system design, and quality assurance.
             </p>
           </article>
         </section>
@@ -641,7 +660,7 @@ function App() {
 
       <footer className="footer">
         <p>
-          © {new Date().getFullYear()} {profile.fullName}. Tech Stack used: React + TypeScript.
+          © {new Date().getFullYear()} {profile.fullName}. All rights reserved.
         </p>
       </footer>
     </div>
