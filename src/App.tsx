@@ -660,7 +660,7 @@ function App() {
 
       <footer className="footer">
         <p>
-          © {new Date().getFullYear()} {profile.fullName}. All rights reserved.
+          © {new Date().getFullYear()} {profile.fullName}. All right reserved.
         </p>
       </footer>
     </div>
